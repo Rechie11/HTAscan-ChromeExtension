@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "HTAscan",
+  "version": "1.0",
+  "description": "Instantly counts words and characters of highlighted text.",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}
